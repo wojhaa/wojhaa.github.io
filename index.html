@@ -7,7 +7,11 @@
 <meta name="description" content="شركة وجهة الرفادة للتجارة: حلول متكاملة في الإعاشة والسقيا والتوريد والتوزيع من مكة المكرمة، من التجهيز إلى الوصول.">
 <meta property="og:title" content="وجهة الرفادة | شريك التنفيذ والتوريد">
 <meta property="og:description" content="حلول متكاملة في الإعاشة والسقيا والتوريد والتوزيع، من التجهيز إلى الوصول.">
-<meta property="og:image" content="https://wojhaa.github.io/assets/img/hero-poster.jpg">
+<meta property="og:image" content="https://wojhaa.github.io/assets/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="وجهة الرفادة — شريك التنفيذ والتوريد">
+<meta name="twitter:image" content="https://wojhaa.github.io/assets/img/share.jpg">
 <meta property="og:url" content="https://wojhaa.github.io/">
 <meta property="og:locale" content="ar_SA">
 <meta name="twitter:card" content="summary_large_image">
@@ -137,6 +141,11 @@ a:hover > .arr, button:hover > .arr { transform: translate(-3px, -3px); }
 .st { border: 1px solid var(--dline); background: rgba(255,255,255,.04); border-radius: 14px; padding: 18px 26px 16px; min-width: 138px; }
 .st b { display: block; font-family: var(--disp); font-weight: 900; font-size: clamp(1.7rem, 2.8vw, 2.3rem); line-height: 1.15; color: #fff; direction: ltr; }
 .st b i { font-style: normal; color: var(--acc); }
+.st b { font-variant-numeric: tabular-nums; }
+.st { transition: border-color .6s, background-color .6s; }
+.st.done { border-color: rgba(244,134,26,.55); background: rgba(244,134,26,.07); }
+.st b.pop { animation: statPop .7s var(--ease); }
+@keyframes statPop { 35% { transform: scale(1.16); } }
 .st b .n { display: inline; font-size: inherit; line-height: inherit; color: inherit; margin: 0; }
 .st span { display: block; font-size: 12.5px; line-height: 1.5; color: rgba(255,255,255,.45); margin-top: 4px; }
 .story .pill { margin-top: 44px; }
@@ -319,6 +328,46 @@ a:hover > .arr, button:hover > .arr { transform: translate(-3px, -3px); }
 .has-cur .card { cursor: none; }
 .has-cur .card .pl { display: none; }
 
+/* معرض الصور */
+.gal { padding-bottom: clamp(72px, 9vw, 128px); }
+.gal .head { margin-bottom: clamp(32px, 4vw, 56px); }
+.gal-nav { display: flex; gap: 10px; direction: ltr; }
+.gal-nav button { width: 52px; height: 52px; border-radius: 50%; border: 1px solid rgba(255,255,255,.22); color: #fff; display: grid; place-items: center; transition: background-color .3s, border-color .3s, color .3s, opacity .3s; }
+.gal-nav button:hover:not(:disabled) { background: var(--acc); border-color: var(--acc); color: var(--ink); }
+.gal-nav button:disabled { opacity: .3; cursor: default; }
+.gal-nav svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.gal-track { display: flex; gap: 16px; overflow-x: auto; overscroll-behavior-x: contain; padding-inline: max(var(--px), calc((100% - 1280px) / 2 + var(--px))); scrollbar-width: none; cursor: grab; }
+.gal-track::-webkit-scrollbar { display: none; }
+.gal-track.drag { cursor: grabbing; }
+.gal-track.drag .ph { pointer-events: none; }
+.ph { position: relative; flex: none; height: clamp(300px, 38vw, 500px); max-width: 84vw; border-radius: 14px; overflow: hidden; background: #161616; cursor: inherit; }
+.ph img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s var(--ease); -webkit-user-drag: none; user-select: none; }
+.ph:hover img { transform: scale(1.045); }
+.ph::after { content: ''; position: absolute; inset: 45% 0 0; background: linear-gradient(to top, rgba(10,10,10,.82), rgba(10,10,10,0)); pointer-events: none; }
+.ph .cp { position: absolute; z-index: 1; inset-inline: 18px; bottom: 16px; display: flex; align-items: baseline; gap: 10px; color: #fff; font-size: 15px; font-weight: 500; line-height: 1.5; text-align: start; }
+.ph .cp i { font-style: normal; font-size: 12px; color: var(--acc); direction: ltr; }
+.gal-bar { position: relative; height: 2px; margin-top: clamp(28px, 3.4vw, 44px); background: rgba(255,255,255,.12); overflow: hidden; }
+.gal-bar span { position: absolute; inset: 0; background: var(--acc); transform: scaleX(.1); transform-origin: right center; }
+.js .gal-track.rv { opacity: 1; transform: none; }
+.js .gal-track.rv:not(.in) .ph { opacity: 0; }
+.js .gal-track.rv.in .ph { animation: riseIn .9s var(--ease) backwards; animation-delay: calc(var(--i, 0) * 70ms); }
+.lbx img { display: none; max-width: 100%; max-height: 78vh; margin-inline: auto; border-radius: 14px; }
+.lbx.pic video { display: none; }
+.lbx.pic img { display: block; }
+.lbx.pic .box { width: auto; max-width: min(1120px, 100%); }
+@media (hover: none) {
+  .gal-nav { display: none; }
+  .gal-track { scroll-snap-type: x proximity; cursor: auto; }
+  .ph { scroll-snap-align: center; }
+}
+@media (max-width: 760px) {
+  .ph { height: clamp(280px, 82vw, 380px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .js .gal-track.rv .ph { opacity: 1 !important; animation: none !important; }
+  .ph img { transition: none; }
+}
+
 /* زر واتساب الثابت وسهم العودة للأعلى */
 .wa { position: fixed; z-index: 52; left: clamp(14px, 2.4vw, 32px); bottom: max(20px, env(safe-area-inset-bottom)); display: flex; align-items: center; gap: 12px; height: 60px; padding: 0 22px 0 8px; border-radius: 999px; background: #131313; color: #fff; border: 1px solid rgba(255,255,255,.16); box-shadow: 0 16px 40px rgba(0,0,0,.32); transition: transform .4s var(--ease), border-color .3s, background-color .3s; }
 .wa:hover { transform: translateY(-4px); border-color: #25D366; background: #181818; }
@@ -433,7 +482,7 @@ a:hover > .arr, button:hover > .arr { transform: translate(-3px, -3px); }
       <a href="#partners">شركاؤنا</a>
     </nav>
     <a class="brand" href="#home" aria-label="وجهة الرفادة — الرئيسية"><img src="assets/logo/mark-white.svg" alt="وجهة الرفادة" width="61" height="34"></a>
-    <a class="pill" href="https://wa.me/966555674090" target="_blank" rel="noopener">تواصل معنا<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 17 7 7M7 16V7h9"/></svg></a>
+    <a class="pill" href="https://wa.me/966555674090?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D9%88%D8%AC%D9%87%D8%A9%20%D8%A7%D9%84%D8%B1%D9%81%D8%A7%D8%AF%D8%A9." target="_blank" rel="noopener">تواصل معنا<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 17 7 7M7 16V7h9"/></svg></a>
   </div>
 </header>
 
@@ -443,7 +492,7 @@ a:hover > .arr, button:hover > .arr { transform: translate(-3px, -3px); }
   <a class="m" href="#work" style="--d:.15s">أعمالنا</a>
   <a class="m" href="#about" style="--d:.2s">قصتنا</a>
   <a class="m" href="#partners" style="--d:.25s">شركاؤنا</a>
-  <a class="pill" href="https://wa.me/966555674090" target="_blank" rel="noopener">تواصل عبر واتساب<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 17 7 7M7 16V7h9"/></svg></a>
+  <a class="pill" href="https://wa.me/966555674090?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D9%88%D8%AC%D9%87%D8%A9%20%D8%A7%D9%84%D8%B1%D9%81%D8%A7%D8%AF%D8%A9." target="_blank" rel="noopener">تواصل عبر واتساب<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 17 7 7M7 16V7h9"/></svg></a>
 </div>
 
 <main>
@@ -574,7 +623,7 @@ a:hover > .arr, button:hover > .arr { transform: translate(-3px, -3px); }
       </div>
       <div class="side rv" style="--d:.16s">
         <p>نحوّل تفاصيل المشروع إلى تنفيذ منظم، بجودة موثوقة ومتابعة ميدانية حتى التسليم.</p>
-        <a class="more" href="https://wa.me/966555674090" target="_blank" rel="noopener" style="margin-top:4px">تحدّث معنا<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 17 7 7M7 16V7h9"/></svg></a>
+        <a class="more" href="https://wa.me/966555674090?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D9%88%D8%AC%D9%87%D8%A9%20%D8%A7%D9%84%D8%B1%D9%81%D8%A7%D8%AF%D8%A9." target="_blank" rel="noopener" style="margin-top:4px">تحدّث معنا<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 17 7 7M7 16V7h9"/></svg></a>
       </div>
     </div>
     <div class="cells rv">
@@ -621,6 +670,37 @@ a:hover > .arr, button:hover > .arr { transform: translate(-3px, -3px); }
       </button>
     </div>
   </div>
+</section>
+
+<!-- معرض الصور -->
+<section class="sec dark gal" id="gallery">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="lb rv">معرض الصور</p>
+        <h2 class="h2 rv" style="--d:.08s">من المستودع إلى الميدان</h2>
+      </div>
+      <div class="gal-nav rv" style="--d:.16s">
+        <button type="button" id="galNext" aria-label="الصور التالية"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+        <button type="button" id="galPrev" aria-label="الصور السابقة" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+  </div>
+  <div class="gal-track rv" id="galTrack" tabindex="-1">
+      <button class="ph" type="button" style="--i:0;aspect-ratio:1778/1000" data-img="assets/gallery/g01.jpg" data-title="التحميل من المستودع"><img src="assets/gallery/g01.jpg" alt="رافعة شوكية تحمّل منصات المياه على الشاحنة داخل المستودع" width="1778" height="1000" loading="lazy" decoding="async" draggable="false"><span class="cp"><i>01</i>التحميل من المستودع</span></button>
+      <button class="ph" type="button" style="--i:1;aspect-ratio:1778/1000" data-img="assets/gallery/g02.jpg" data-title="الوصول إلى الموقع"><img src="assets/gallery/g02.jpg" alt="شاحنة السقيا المبرّدة في موقع التوزيع قرب الحرم المكي" width="1778" height="1000" loading="lazy" decoding="async" draggable="false"><span class="cp"><i>02</i>الوصول إلى الموقع</span></button>
+      <button class="ph" type="button" style="--i:2;aspect-ratio:562/1000" data-img="assets/gallery/g03.jpg" data-title="فريق وجهة في الميدان"><img src="assets/gallery/g03.jpg" alt="أحد أفراد الفريق بسترة تحمل شعار وجهة الرفادة" width="562" height="1000" loading="lazy" decoding="async" draggable="false"><span class="cp"><i>03</i>فريق وجهة في الميدان</span></button>
+      <button class="ph" type="button" style="--i:3;aspect-ratio:1778/1000" data-img="assets/gallery/g04.jpg" data-title="التوزيع"><img src="assets/gallery/g04.jpg" alt="توزيع عبوات المياه على ضيوف الرحمن في ساحات الحرم" width="1778" height="1000" loading="lazy" decoding="async" draggable="false"><span class="cp"><i>04</i>التوزيع</span></button>
+      <button class="ph" type="button" style="--i:4;aspect-ratio:720/1000" data-img="assets/gallery/g05.jpg" data-title="من يدٍ إلى يد"><img src="assets/gallery/g05.jpg" alt="أحد أفراد الفريق يناول عبوة ماء لحاج" width="720" height="1000" loading="lazy" decoding="async" draggable="false"><span class="cp"><i>05</i>من يدٍ إلى يد</span></button>
+      <button class="ph" type="button" style="--i:5;aspect-ratio:1333/1000" data-img="assets/gallery/g06.jpg" data-title="السقيا"><img src="assets/gallery/g06.jpg" alt="أحد أفراد الفريق يقدّم المياه للحجاج" width="1333" height="1000" loading="lazy" decoding="async" draggable="false"><span class="cp"><i>06</i>السقيا</span></button>
+      <button class="ph" type="button" style="--i:6;aspect-ratio:562/1000" data-img="assets/gallery/g07.jpg" data-title="السقيا المتنقلة"><img src="assets/gallery/g07.jpg" alt="ساقٍ يحمل حقيبة السقيا على ظهره بين الحجاج" width="562" height="1000" loading="lazy" decoding="async" draggable="false"><span class="cp"><i>07</i>السقيا المتنقلة</span></button>
+      <button class="ph" type="button" style="--i:7;aspect-ratio:562/1000" data-img="assets/gallery/g08.jpg" data-title="في محيط الحرم"><img src="assets/gallery/g08.jpg" alt="توزيع المياه على مجموعة من الحجاج قرب أبراج مكة" width="562" height="1000" loading="lazy" decoding="async" draggable="false"><span class="cp"><i>08</i>في محيط الحرم</span></button>
+      <button class="ph" type="button" style="--i:8;aspect-ratio:750/1000" data-img="assets/gallery/g09.jpg" data-title="وجبات الإفطار"><img src="assets/gallery/g09.jpg" alt="وجبة إفطار مغلّفة وخلفها ساحات الحرم المكي" width="750" height="1000" loading="lazy" decoding="async" draggable="false"><span class="cp"><i>09</i>وجبات الإفطار</span></button>
+      <button class="ph" type="button" style="--i:9;aspect-ratio:1333/1000" data-img="assets/gallery/g10.jpg" data-title="ضيوف الرحمن"><img src="assets/gallery/g10.jpg" alt="حاجّان يشربان الماء في ساحات الحرم" width="1333" height="1000" loading="lazy" decoding="async" draggable="false"><span class="cp"><i>10</i>ضيوف الرحمن</span></button>
+      <button class="ph" type="button" style="--i:10;aspect-ratio:1778/1000" data-img="assets/gallery/g11.jpg" data-title="ماء بارد في وقته"><img src="assets/gallery/g11.jpg" alt="حاج يشرب الماء وخلفه برج الساعة" width="1778" height="1000" loading="lazy" decoding="async" draggable="false"><span class="cp"><i>11</i>ماء بارد في وقته</span></button>
+      <button class="ph" type="button" style="--i:11;aspect-ratio:1778/1000" data-img="assets/gallery/g12.jpg" data-title="الأثر"><img src="assets/gallery/g12.jpg" alt="طفل يشرب الماء في ساحات الحرم" width="1778" height="1000" loading="lazy" decoding="async" draggable="false"><span class="cp"><i>12</i>الأثر</span></button>
+  </div>
+  <div class="wrap"><div class="gal-bar" aria-hidden="true"><span id="galBar"></span></div></div>
 </section>
 
 <!-- الشركاء -->
@@ -688,7 +768,7 @@ a:hover > .arr, button:hover > .arr { transform: translate(-3px, -3px); }
     <h2><span class="mask"><span>عندما يكون التنفيذ مسؤولية…</span></span> <span class="mask"><span class="o" style="--d:.12s">تكون وجهة الرفادة خياركم</span></span></h2>
     <p>في وجهة الرفادة نؤمن أن نجاح المشروع يبدأ بشريك يعتمد عليه؛ لذلك نقدم حلولًا متكاملة في الإعاشة والتوريد والتوزيع، نديرها باحترافية من دراسة الاحتياج والتخطيط، إلى التنفيذ والإشراف والتوثيق، حتى التسليم بجودة وثقة تليق بتطلعات عملائنا.</p>
     <div class="act">
-      <a class="pill" href="https://wa.me/966555674090" target="_blank" rel="noopener">تواصل معنا<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 17 7 7M7 16V7h9"/></svg></a>
+      <a class="pill" href="https://wa.me/966555674090?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D9%88%D8%AC%D9%87%D8%A9%20%D8%A7%D9%84%D8%B1%D9%81%D8%A7%D8%AF%D8%A9." target="_blank" rel="noopener">تواصل معنا<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 17 7 7M7 16V7h9"/></svg></a>
       <a class="mail" href="mailto:Wojhaa.sa@gmail.com"><span class="ltr">Wojhaa.sa@gmail.com</span></a>
     </div>
   </div>
@@ -730,7 +810,7 @@ a:hover > .arr, button:hover > .arr { transform: translate(-3px, -3px); }
   </div></div>
 </footer>
 
-<a class="wa" href="https://wa.me/966555674090" target="_blank" rel="noopener" aria-label="تواصل معنا على واتساب">
+<a class="wa" href="https://wa.me/966555674090?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D9%88%D8%AC%D9%87%D8%A9%20%D8%A7%D9%84%D8%B1%D9%81%D8%A7%D8%AF%D8%A9." target="_blank" rel="noopener" aria-label="تواصل معنا على واتساب">
   <span class="wa-t"><small>واتساب</small>تواصل معنا</span>
   <span class="wa-i" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></span>
 </a>
@@ -742,10 +822,11 @@ a:hover > .arr, button:hover > .arr { transform: translate(-3px, -3px); }
 
 <div class="cur" id="cur" aria-hidden="true">تشغيل</div>
 
-<div class="lbx" id="lbx" role="dialog" aria-modal="true" aria-label="مشغّل الفيديو" aria-hidden="true">
+<div class="lbx" id="lbx" role="dialog" aria-modal="true" aria-label="عارض الوسائط" aria-hidden="true">
   <div class="box">
     <div class="ttl"><b id="lbxTitle"></b><button class="x" id="lbxClose" type="button" aria-label="إغلاق"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
     <video id="lbxVideo" controls playsinline preload="none"></video>
+    <img id="lbxImg" alt="">
   </div>
 </div>
 
@@ -833,15 +914,22 @@ a:hover > .arr, button:hover > .arr { transform: translate(-3px, -3px); }
 
   /* العدّادات */
   var counters = document.querySelectorAll('[data-count]');
-  function countUp(el) {
-    var end = +el.getAttribute('data-count'), t0 = 0, dur = 1700;
+  function countUp(el, dur, delay) {
+    var end = +el.getAttribute('data-count'), t0 = 0, id = (el._run = (el._run || 0) + 1);
+    var stat = el.classList.contains('n');
     function step(t) {
+      if (el._run !== id) return;
       if (!t0) t0 = t;
-      var p = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - p, 4);
+      var p = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - p, stat ? 2 : 4);
       el.textContent = Math.round(end * e).toLocaleString('en-US');
-      if (p < 1) requestAnimationFrame(step);
+      if (p < 1) { requestAnimationFrame(step); return; }
+      if (stat) {
+        var b = el.parentNode;
+        b.classList.remove('pop'); void b.offsetWidth; b.classList.add('pop');
+        b.parentNode.classList.add('done');
+      }
     }
-    requestAnimationFrame(step);
+    setTimeout(function () { if (el._run === id) requestAnimationFrame(step); }, delay || 0);
   }
 
   /* ظهور العناصر عند التمرير */
@@ -852,9 +940,22 @@ a:hover > .arr, button:hover > .arr { transform: translate(-3px, -3px); }
     }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
     items.forEach(function (el) { if (el.classList.contains('card')) pendingCards.push(el); else io.observe(el); });
     checkCards();
+    var statEls = document.querySelectorAll('.st .n');
     var cio = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) { if (e.isIntersecting) { countUp(e.target); cio.unobserve(e.target); } });
-    }, { threshold: 0.6 });
+      entries.forEach(function (e) {
+        var el = e.target, stat = el.classList.contains('n');
+        if (e.intersectionRatio >= 0.6) {
+          if (el._on) return;
+          el._on = true;
+          if (stat) countUp(el, 2400, Array.prototype.indexOf.call(statEls, el) * 320);
+          else { countUp(el, 1700, 0); cio.unobserve(el); }
+        } else if (stat && !e.isIntersecting && el._on) {
+          /* أرقام «خبرة ميدانية» تعيد العدّ كل مرة يرجع الزائر للقسم */
+          el._on = false; el._run = (el._run || 0) + 1; el.textContent = '0';
+          el.parentNode.classList.remove('pop'); el.parentNode.parentNode.classList.remove('done');
+        }
+      });
+    }, { threshold: [0, 0.6] });
     counters.forEach(function (el) { el.textContent = '0'; cio.observe(el); });
   } else {
     items.forEach(function (el) { el.classList.add('in'); });
@@ -923,25 +1024,75 @@ a:hover > .arr, button:hover > .arr { transform: translate(-3px, -3px); }
   var lt = document.getElementById('lbxTitle');
   var lclose = document.getElementById('lbxClose');
   var lastFocus = null;
-  function openVideo(el) {
+  var li = document.getElementById('lbxImg');
+  function showBox(el) {
     lastFocus = el;
     lt.textContent = el.getAttribute('data-title') || '';
-    lv.poster = el.getAttribute('data-poster') || '';
-    lv.src = el.getAttribute('data-video');
     lbx.classList.add('open'); lbx.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
     lbxOpen = true; syncHero();
     if (cur) setCur(false);
-    var p = lv.play(); if (p && p.catch) p.catch(function () {});
     lclose.focus();
+  }
+  function openVideo(el) {
+    lbx.classList.remove('pic');
+    lv.poster = el.getAttribute('data-poster') || '';
+    lv.src = el.getAttribute('data-video');
+    showBox(el);
+    var p = lv.play(); if (p && p.catch) p.catch(function () {});
+  }
+  function openImage(el) {
+    lbx.classList.add('pic');
+    li.src = el.getAttribute('data-img');
+    li.alt = el.querySelector('img').alt;
+    showBox(el);
   }
   function closeVideo() {
     if (!lbxOpen) return;
-    lv.pause(); lv.removeAttribute('src'); lv.load();
+    if (lv.getAttribute('src')) { lv.pause(); lv.removeAttribute('src'); lv.load(); }
     lbx.classList.remove('open'); lbx.setAttribute('aria-hidden', 'true');
     document.body.style.overflow = '';
     lbxOpen = false; syncHero();
-    if (lastFocus) lastFocus.focus();
+    if (lastFocus) lastFocus.focus({ preventScroll: true });
+  }
+
+  /* معرض الصور: أسهم، سحب بالفأرة، وخط يبيّن الموضع */
+  var gal = document.getElementById('galTrack');
+  if (gal) {
+    var gbar = document.getElementById('galBar');
+    var gprev = document.getElementById('galPrev'), gnext = document.getElementById('galNext');
+    var gTick = false, dragged = false;
+    function galSync() {
+      var max = gal.scrollWidth - gal.clientWidth;
+      var p = max > 0 ? Math.min(1, Math.abs(gal.scrollLeft) / max) : 0;
+      gbar.style.transform = 'scaleX(' + (0.1 + p * 0.9).toFixed(3) + ')';
+      gprev.disabled = p < 0.01; gnext.disabled = p > 0.99;
+      gTick = false;
+    }
+    gal.addEventListener('scroll', function () { if (!gTick) { gTick = true; requestAnimationFrame(galSync); } }, { passive: true });
+    function galStep(dir) { gal.scrollBy({ left: -dir * gal.clientWidth * 0.72, behavior: reduce ? 'auto' : 'smooth' }); }
+    gnext.addEventListener('click', function () { galStep(1); });
+    gprev.addEventListener('click', function () { galStep(-1); });
+    var down = false, sx = 0, sl = 0;
+    gal.addEventListener('mousedown', function (e) { if (e.button !== 0) return; down = true; dragged = false; sx = e.clientX; sl = gal.scrollLeft; });
+    window.addEventListener('mousemove', function (e) {
+      if (!down) return;
+      var dx = e.clientX - sx;
+      if (!dragged && Math.abs(dx) > 6) { dragged = true; gal.classList.add('drag'); }
+      if (dragged) gal.scrollLeft = sl - dx;
+    });
+    window.addEventListener('mouseup', function () {
+      if (!down) return;
+      down = false; gal.classList.remove('drag');
+      if (dragged) setTimeout(function () { dragged = false; }, 0);
+    });
+    gal.addEventListener('click', function (e) {
+      if (dragged) { e.preventDefault(); return; }
+      var ph = e.target.closest('.ph');
+      if (ph) openImage(ph);
+    });
+    window.addEventListener('resize', galSync);
+    galSync();
   }
   document.querySelectorAll('[data-video]').forEach(function (el) {
     el.addEventListener('click', function () { openVideo(el); });
