@@ -319,6 +319,45 @@ a:hover > .arr, button:hover > .arr { transform: translate(-3px, -3px); }
 .has-cur .card { cursor: none; }
 .has-cur .card .pl { display: none; }
 
+/* زر واتساب الثابت وسهم العودة للأعلى */
+.wa { position: fixed; z-index: 52; left: clamp(14px, 2.4vw, 32px); bottom: max(20px, env(safe-area-inset-bottom)); display: flex; align-items: center; gap: 12px; height: 60px; padding: 0 22px 0 8px; border-radius: 999px; background: #131313; color: #fff; border: 1px solid rgba(255,255,255,.16); box-shadow: 0 16px 40px rgba(0,0,0,.32); transition: transform .4s var(--ease), border-color .3s, background-color .3s; }
+.wa:hover { transform: translateY(-4px); border-color: #25D366; background: #181818; }
+.js .wa { animation: dockIn 1s var(--ease) 1.5s backwards; }
+@keyframes dockIn { from { transform: translateY(160%); opacity: 0; } }
+.wa-t { display: flex; flex-direction: column; font-size: 14.5px; font-weight: 600; line-height: 1.3; white-space: nowrap; }
+.wa-t small { font-size: 11px; font-weight: 500; color: #3BE07F; }
+.wa-i { position: relative; z-index: 0; flex: none; width: 44px; height: 44px; border-radius: 50%; background: #25D366; display: grid; place-items: center; animation: waBeat 2.4s var(--ease) infinite; }
+.wa-i svg { width: 24px; height: 24px; fill: #fff; }
+.wa-i::before, .wa-i::after { content: ''; position: absolute; inset: 0; z-index: -1; border-radius: 50%; background: #25D366; opacity: 0; animation: waRing 2.4s cubic-bezier(.2,.6,.3,1) infinite; }
+.wa-i::after { animation-delay: .45s; }
+@keyframes waBeat { 0%, 28%, 100% { transform: none; } 8% { transform: scale(1.12); } 16% { transform: scale(.97); } }
+@keyframes waRing { 0% { transform: scale(1); opacity: .55; } 70%, 100% { transform: scale(2.15); opacity: 0; } }
+
+.up { position: fixed; z-index: 52; right: clamp(14px, 2.4vw, 32px); bottom: max(24px, env(safe-area-inset-bottom)); width: 52px; height: 52px; border-radius: 50%; background: #131313; color: #fff; display: grid; place-items: center; box-shadow: 0 16px 40px rgba(0,0,0,.32); opacity: 0; visibility: hidden; transform: translateY(18px) scale(.86); transition: opacity .4s, visibility .4s, transform .5s var(--ease), background-color .3s, color .3s; }
+.up.on { opacity: 1; visibility: visible; transform: none; }
+.up.on:hover { background: var(--acc); color: var(--ink); }
+.up .ring { position: absolute; inset: 0; width: 100%; height: 100%; transform: rotate(-90deg); fill: none; stroke-width: 2; }
+.up .ring .tr { stroke: rgba(255,255,255,.16); }
+.up .ring .pg { stroke: var(--acc); stroke-linecap: round; stroke-dasharray: 144.5px; stroke-dashoffset: calc(144.5px * (1 - var(--p, 0))); transition: stroke .3s; }
+.up.on:hover .ring .pg { stroke: var(--ink); }
+.up i { width: 20px; height: 20px; overflow: hidden; display: grid; }
+.up i svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.up:hover i svg { animation: upGo .6s var(--ease); }
+@keyframes upGo { 0% { transform: none; } 45% { transform: translateY(-120%); } 46% { transform: translateY(120%); } 100% { transform: none; } }
+.foot .bar > div { justify-content: center; gap: 18px; }
+@media (max-width: 760px) {
+  .wa { height: 54px; gap: 10px; padding: 0 18px 0 7px; }
+  .wa-i { width: 40px; height: 40px; }
+  .wa-i svg { width: 22px; height: 22px; }
+  .wa-t { font-size: 13.5px; }
+  .up { width: 48px; height: 48px; bottom: max(23px, env(safe-area-inset-bottom)); }
+  .foot .bar > div { padding-bottom: 98px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .js .wa, .wa-i, .wa-i::before, .wa-i::after, .up:hover i svg { animation: none; }
+  .wa, .up { transition: none; }
+}
+
 /* الشاشات الأصغر */
 @media (max-width: 1023px) {
   .nav { display: none; }
@@ -691,6 +730,16 @@ a:hover > .arr, button:hover > .arr { transform: translate(-3px, -3px); }
   </div></div>
 </footer>
 
+<a class="wa" href="https://wa.me/966555674090" target="_blank" rel="noopener" aria-label="تواصل معنا على واتساب">
+  <span class="wa-t"><small>واتساب</small>تواصل معنا</span>
+  <span class="wa-i" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></span>
+</a>
+
+<button class="up" id="up" type="button" aria-label="العودة إلى أعلى الصفحة">
+  <svg class="ring" viewBox="0 0 52 52" aria-hidden="true"><circle class="tr" cx="26" cy="26" r="23"/><circle class="pg" cx="26" cy="26" r="23"/></svg>
+  <i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20V4M5 11l7-7 7 7"/></svg></i>
+</button>
+
 <div class="cur" id="cur" aria-hidden="true">تشغيل</div>
 
 <div class="lbx" id="lbx" role="dialog" aria-modal="true" aria-label="مشغّل الفيديو" aria-hidden="true">
@@ -707,6 +756,7 @@ a:hover > .arr, button:hover > .arr { transform: translate(-3px, -3px); }
   var prog = document.getElementById('prog');
   var hero = document.getElementById('home');
   var hv = document.getElementById('heroVideo');
+  var up = document.getElementById('up'), upOn = false;
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var fine = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
   var hasIO = 'IntersectionObserver' in window;
@@ -767,11 +817,19 @@ a:hover > .arr, button:hover > .arr { transform: translate(-3px, -3px); }
     if (!reduce && y <= heroH) hero.style.setProperty('--hp', (y / heroH).toFixed(3));
     if (curOn) { var el = document.elementFromPoint(tx, ty); if (!el || !el.closest('.card')) setCur(false); }
     if (pendingCards.length) checkCards();
+    /* سهم العودة للأعلى يظهر بعد النزول، وحلقته تبيّن موضعك في الصفحة */
+    var show = y > window.innerHeight * 1.2;
+    if (show !== upOn) { upOn = show; up.classList.toggle('on', show); }
+    if (show) up.style.setProperty('--p', (max > 0 ? Math.min(1, y / max) : 0).toFixed(3));
     ticking = false;
   }
   window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
   window.addEventListener('resize', function () { heroH = hero.offsetHeight; if (pendingCards.length) checkCards(); });
   onScroll();
+
+  up.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+  });
 
   /* العدّادات */
   var counters = document.querySelectorAll('[data-count]');
