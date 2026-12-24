@@ -262,6 +262,7 @@ a:hover > .arr, button:hover > .arr { transform: translate(-3px, -3px); }
 .foot .col p { margin-bottom: 8px; }
 .foot .col a:hover { color: #fff; }
 .foot .col p.s { color: rgba(255,255,255,.4); }
+.foot .col p.city { margin-top: 22px; font-weight: 500; }
 .foot .bar { border-top: 1px solid var(--dline); }
 .foot .bar > div { max-width: 1400px; margin-inline: auto; padding: 20px clamp(20px, 3vw, 40px); display: flex; align-items: center; justify-content: space-between; gap: 16px; font-size: 12px; color: rgba(255,255,255,.32); }
 .foot .bar img { height: 20px; width: auto; opacity: .7; }
@@ -400,7 +401,7 @@ a:hover > .arr, button:hover > .arr { transform: translate(-3px, -3px); }
   .wa-i svg { width: 22px; height: 22px; }
   .wa-t { font-size: 13.5px; }
   .up { width: 48px; height: 48px; bottom: max(23px, env(safe-area-inset-bottom)); }
-  .foot .bar > div { padding-bottom: 98px; }
+  .foot .bar > div { padding-top: 16px; padding-bottom: 88px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .js .wa, .wa-i, .wa-i::before, .wa-i::after, .up:hover i svg { animation: none; }
@@ -440,7 +441,13 @@ a:hover > .arr, button:hover > .arr { transform: translate(-3px, -3px); }
   .c-b, .c-c, .c-d, .c-e { grid-column: span 12; height: 240px; }
   .steps ol { grid-template-columns: 1fr 1fr; }
   .st { min-width: 0; flex: 1 1 28%; padding: 16px 10px 14px; }
-  .foot .cols { grid-template-columns: 1fr; }
+  .foot .cols { grid-template-columns: .8fr 1.2fr; gap: 26px 20px; padding-top: 40px; padding-bottom: 26px; }
+  .foot .logo { height: 50px; }
+  .foot .about { margin-top: 14px; font-size: 13.5px; line-height: 1.7; }
+  .foot .soc { margin-top: 4px; }
+  .foot h4 { margin-bottom: 4px; }
+  .foot .col a { padding-block: 9px; overflow-wrap: anywhere; }
+  .foot .col p.city { margin-top: 10px; }
   .foot .bar > div { flex-direction: row; }
   .cta .act { gap: 18px; }
 }
@@ -800,7 +807,7 @@ a:hover > .arr, button:hover > .arr { transform: translate(-3px, -3px); }
       <h4>تواصل معنا</h4>
       <a href="mailto:Wojhaa.sa@gmail.com"><span class="ltr">Wojhaa.sa@gmail.com</span></a>
       <a href="tel:+966555674090"><span class="ltr">0555674090</span></a>
-      <p style="margin-top:22px;font-weight:500">مكة المكرمة</p>
+      <p class="city">مكة المكرمة</p>
       <p class="s">الزايدي</p>
     </div>
   </div>
