@@ -1,0 +1,721 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>وجهة الرفادة | شريك التنفيذ والتوريد</title>
+<meta name="description" content="شركة وجهة الرفادة للتجارة: حلول متكاملة في الإعاشة والسقيا والتوريد والتوزيع من مكة المكرمة، من التجهيز إلى الوصول.">
+<meta property="og:title" content="وجهة الرفادة | شريك التنفيذ والتوريد">
+<meta property="og:description" content="حلول متكاملة في الإعاشة والسقيا والتوريد والتوزيع، من التجهيز إلى الوصول.">
+<meta property="og:image" content="assets/img/hero-poster.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0A0A0A">
+<link rel="icon" type="image/svg+xml" href="assets/logo/mark-color.svg">
+<link rel="preload" as="font" type="font/ttf" href="assets/fonts/Handicrafts-Black.ttf" crossorigin>
+<script>document.documentElement.classList.add('js');</script>
+<style>
+@font-face { font-family: 'Plex Arabic'; src: url('assets/fonts/IBMPlexSansArabic-Regular.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Plex Arabic'; src: url('assets/fonts/IBMPlexSansArabic-Medium.ttf') format('truetype'); font-weight: 500; font-display: swap; }
+@font-face { font-family: 'Plex Arabic'; src: url('assets/fonts/IBMPlexSansArabic-SemiBold.ttf') format('truetype'); font-weight: 600; font-display: swap; }
+@font-face { font-family: 'Handicrafts'; src: url('assets/fonts/Handicrafts-Black.ttf') format('truetype'); font-weight: 900; font-display: swap; }
+
+:root {
+  --ink: #0A0A0A;
+  --ink2: #0D0D0D;
+  --acc: #F4861A;
+  --acc-d: #D26F06;
+  --line: rgba(10,10,10,.09);
+  --dline: rgba(255,255,255,.1);
+  --body: 'Plex Arabic', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+  --disp: 'Handicrafts', 'Plex Arabic', system-ui, sans-serif;
+  --px: clamp(24px, 4.5vw, 64px);
+  --sec: clamp(88px, 11.4vw, 164px);
+  --ease: cubic-bezier(.22, .8, .24, 1);
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { font-family: var(--body); background: var(--ink); color: var(--ink); font-size: 16px; line-height: 1.8; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+img, video { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+ul { list-style: none; }
+p { text-wrap: pretty; }
+h1, h2, h3 { font-family: var(--disp); font-weight: 900; text-wrap: balance; }
+:focus-visible { outline: 2px solid var(--acc); outline-offset: 4px; border-radius: 4px; }
+.ltr { direction: ltr; unicode-bidi: isolate; display: inline-block; }
+.wrap { position: relative; width: 100%; max-width: 1280px; margin-inline: auto; padding-inline: var(--px); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* الحركة */
+.js .rv { opacity: 0; transform: translateY(28px); transition: opacity .9s var(--ease), transform .9s var(--ease); transition-delay: var(--d, 0s); }
+.js .rv.in { opacity: 1; transform: none; }
+.mask { display: block; overflow: hidden; padding-block: .14em; margin-block: -.14em; }
+.mask > span { display: block; }
+.js .mask > span { transform: translateY(118%); transition: transform 1.1s var(--ease); transition-delay: var(--d, 0s); }
+.js .in .mask > span, .js .mask.in > span { transform: none; }
+
+/* عناصر مشتركة */
+.lb { font-size: 12px; line-height: 1.4; color: var(--acc-d); font-weight: 500; }
+.dark .lb { color: var(--acc); }
+.h2 { font-size: clamp(2.1rem, 4.2vw, 3.5rem); line-height: 1.2; margin-top: 10px; color: var(--ink); }
+.dark .h2 { color: #fff; }
+.sec { position: relative; overflow: hidden; padding-block: var(--sec); }
+.work, .partners, .ident { scroll-margin-top: 110px; }
+.light { background: #fff; color: var(--ink); }
+.dark { background: var(--ink); color: #fff; }
+.head { display: flex; align-items: flex-end; justify-content: space-between; gap: 32px; margin-bottom: clamp(40px, 5.5vw, 76px); }
+.head .side { max-width: 320px; font-size: 15px; line-height: 1.75; color: rgba(10,10,10,.5); }
+.more { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; color: rgba(10,10,10,.5); transition: color .3s; white-space: nowrap; }
+.more:hover { color: var(--acc-d); }
+.dark .more { color: rgba(255,255,255,.5); }
+.dark .more:hover { color: var(--acc); }
+.arr { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: transform .3s var(--ease); flex: none; }
+a:hover > .arr, button:hover > .arr { transform: translate(-3px, -3px); }
+.pill { display: inline-flex; align-items: center; gap: 12px; background: var(--acc); color: var(--ink); font-weight: 600; font-size: 15px; line-height: 1.4; padding: 0 30px; height: 56px; border-radius: 999px; transition: transform .3s var(--ease), background-color .3s; }
+.pill:hover { background: #FF9A36; transform: scale(1.03); }
+.pill:active { transform: scale(.98); }
+
+/* شريط التقدّم */
+.prog { position: fixed; top: 0; inset-inline: 0; height: 2px; background: var(--acc); z-index: 70; transform: scaleX(0); transform-origin: right center; }
+
+/* الترويسة */
+.top { position: fixed; top: 0; inset-inline: 0; z-index: 60; height: 80px; transition: background-color .7s, backdrop-filter .7s; }
+.top.scrolled { background: rgba(10,10,10,.92); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+.top .in { height: 100%; max-width: 1400px; margin-inline: auto; padding-inline: clamp(20px, 3vw, 40px); display: flex; align-items: center; justify-content: space-between; position: relative; }
+.nav { display: flex; align-items: center; gap: 22px; }
+.nav a { font-size: 14px; font-weight: 500; color: rgba(255,255,255,.8); transition: color .3s; }
+.nav a:hover { color: #fff; }
+.brand { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); display: block; }
+.brand img { height: 34px; width: auto; }
+.top .pill { height: 40px; padding: 0 20px; font-size: 14px; gap: 9px; }
+.burger { display: none; width: 44px; height: 44px; margin-inline-start: -10px; position: relative; z-index: 2; }
+.burger span { display: block; width: 24px; height: 1.5px; background: #fff; margin: 7px auto; transition: transform .4s var(--ease), opacity .3s; }
+.burger[aria-expanded="true"] span:nth-child(1) { transform: translateY(8.5px) rotate(45deg); }
+.burger[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+.burger[aria-expanded="true"] span:nth-child(3) { transform: translateY(-8.5px) rotate(-45deg); }
+
+/* قائمة الجوال */
+.menu { position: fixed; inset: 0; z-index: 55; background: var(--ink); display: flex; flex-direction: column; justify-content: center; padding: 96px var(--px) 40px; opacity: 0; visibility: hidden; transition: opacity .45s, visibility .45s; }
+.menu.open { opacity: 1; visibility: visible; }
+.menu a.m { display: block; font-family: var(--disp); font-weight: 900; font-size: clamp(2rem, 9vw, 3rem); line-height: 1.5; color: #fff; border-bottom: 1px solid var(--dline); padding-block: 10px; transform: translateY(18px); opacity: 0; transition: transform .6s var(--ease), opacity .6s, color .3s; transition-delay: var(--d, 0s); }
+.menu.open a.m { transform: none; opacity: 1; }
+.menu a.m:hover { color: var(--acc); }
+.menu .pill { margin-top: 32px; align-self: flex-start; }
+
+/* الواجهة */
+.hero { position: relative; min-height: min(100vh, 1080px); min-height: min(100svh, 1080px); display: flex; flex-direction: column; justify-content: center; overflow: hidden; background: var(--ink); color: #fff; }
+.hero video, .hero .poster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.hero .shade { position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(10,10,10,.62) 0%, rgba(10,10,10,.28) 26%, rgba(10,10,10,.42) 58%, rgba(10,10,10,.94) 100%), linear-gradient(to left, rgba(10,10,10,.55) 0%, rgba(10,10,10,0) 62%); }
+.hero .wrap { padding-top: min(15vh, 150px); }
+.hero .kick { font-size: 12.5px; color: rgba(255,255,255,.6); }
+.hero h1 { color: #fff; font-size: clamp(2.9rem, 8vw, 8.2rem); line-height: 1.12; margin-top: 14px; margin-bottom: 26px; }
+.hero .sb { font-size: clamp(16px, 1.35vw, 18.5px); line-height: 1.9; color: rgba(255,255,255,.68); max-width: 470px; }
+.play { display: inline-flex; align-items: center; gap: 14px; margin-top: 36px; font-size: 14px; color: rgba(255,255,255,.75); transition: color .3s; }
+.play i { width: 46px; height: 46px; border-radius: 50%; border: 1px solid rgba(255,255,255,.4); display: grid; place-items: center; transition: background-color .3s, border-color .3s, transform .3s var(--ease); }
+.play i svg { width: 14px; height: 14px; fill: #fff; margin-inline-end: -2px; transition: fill .3s; }
+.play:hover { color: #fff; }
+.play:hover i { background: var(--acc); border-color: var(--acc); transform: scale(1.08); }
+.play:hover i svg { fill: var(--ink); }
+.scroll { position: absolute; bottom: 30px; left: 50%; width: 1px; height: 54px; background: rgba(255,255,255,.18); overflow: hidden; }
+.scroll::after { content: ''; position: absolute; inset: 0; background: var(--acc); transform: translateY(-100%); animation: drop 2.2s var(--ease) infinite; }
+@keyframes drop { 0% { transform: translateY(-100%); } 60%, 100% { transform: translateY(100%); } }
+
+/* من نحن */
+.story { background: var(--ink2); color: #fff; text-align: center; padding-block: clamp(96px, 11vw, 160px); }
+.story .dots { position: absolute; inset: 0; background-image: radial-gradient(rgba(255,255,255,.11) 1px, transparent 1.4px); background-size: 22px 22px; -webkit-mask-image: radial-gradient(ellipse 60% 62% at 50% 46%, #000 0%, transparent 78%); mask-image: radial-gradient(ellipse 60% 62% at 50% 46%, #000 0%, transparent 78%); }
+.story .glow { position: absolute; inset: 0; background: radial-gradient(ellipse 62% 50% at 50% 48%, rgba(244,134,26,.12) 0%, transparent 70%); }
+.story .t1 { color: #fff; font-size: clamp(2.7rem, 6vw, 5rem); line-height: 1.2; margin-top: 26px; }
+.story .t2 { font-family: var(--disp); font-weight: 900; color: var(--acc); font-size: clamp(1.5rem, 2.6vw, 2.1rem); line-height: 1.4; margin-top: 4px; }
+.story p.d { max-width: 440px; margin: 26px auto 0; font-size: 16px; line-height: 1.85; color: rgba(255,255,255,.5); }
+.stats { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; margin-top: 40px; }
+.st { border: 1px solid var(--dline); background: rgba(255,255,255,.04); border-radius: 14px; padding: 18px 26px 16px; min-width: 138px; }
+.st b { display: block; font-family: var(--disp); font-weight: 900; font-size: clamp(1.7rem, 2.8vw, 2.3rem); line-height: 1.15; color: #fff; direction: ltr; }
+.st b i { font-style: normal; color: var(--acc); }
+.st span { display: block; font-size: 12.5px; line-height: 1.5; color: rgba(255,255,255,.45); margin-top: 4px; }
+.story .pill { margin-top: 44px; }
+.story .fade { position: absolute; bottom: 0; inset-inline: 0; height: 110px; background: linear-gradient(to top, var(--ink), transparent); }
+
+/* الخدمات */
+.svc .gridbg { position: absolute; inset: 0; opacity: .03; background-image: linear-gradient(rgba(255,255,255,.8) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.8) 1px, transparent 1px); background-size: 80px 80px; pointer-events: none; }
+.rows { border-bottom: 1px solid var(--dline); }
+.row { position: relative; border-top: 1px solid var(--dline); }
+.row::before { content: ''; position: absolute; inset: 0; background: rgba(255,255,255,.04); opacity: 0; transition: opacity .35s; pointer-events: none; }
+.row:hover::before, .row.open::before { opacity: 1; }
+.row > button { position: relative; width: 100%; display: flex; align-items: center; gap: clamp(16px, 2.4vw, 32px); padding: clamp(24px, 2.6vw, 34px) 8px; text-align: start; }
+.row .no { font-size: 13px; color: rgba(255,255,255,.28); flex: none; width: 22px; direction: ltr; text-align: right; }
+.row h3 { flex: 1; color: #fff; font-size: clamp(1.35rem, 2.6vw, 2.1rem); line-height: 1.4; transition: color .3s; }
+.row .ic { flex: none; color: rgba(255,255,255,.25); transition: color .3s, transform .5s var(--ease); }
+.row .ic svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; display: block; }
+.row:hover .ic, .row.open .ic { color: var(--acc); }
+.row.open .ic { transform: rotate(-135deg); }
+.panel { position: relative; display: grid; grid-template-rows: 0fr; transition: grid-template-rows .6s var(--ease); }
+.row.open .panel { grid-template-rows: 1fr; }
+.panel > div { overflow: hidden; }
+.panel .inner { padding: 4px 8px 40px; padding-inline-start: calc(30px + clamp(16px, 2.4vw, 32px)); display: grid; grid-template-columns: 1fr 1.5fr; gap: clamp(24px, 4vw, 64px); }
+.panel .d { font-size: 16px; line-height: 1.95; color: rgba(255,255,255,.62); }
+.panel .sub { font-size: 12px; color: var(--acc); margin-top: 22px; margin-bottom: 10px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { border: 1px solid rgba(255,255,255,.2); border-radius: 999px; padding: 3px 14px; font-size: 13px; line-height: 1.7; color: rgba(255,255,255,.8); }
+.items { display: grid; grid-template-columns: 1fr 1fr; column-gap: 28px; border-top: 1px solid var(--dline); align-content: start; }
+.items > div { padding: 14px 0 15px; border-bottom: 1px solid var(--dline); }
+.items h4 { font-family: var(--body); font-weight: 600; font-size: 15.5px; line-height: 1.6; color: #fff; }
+.items p { font-size: 13.5px; line-height: 1.7; color: rgba(255,255,255,.45); margin-top: 2px; }
+.steps { margin-top: clamp(64px, 8vw, 112px); }
+.steps .cap { display: flex; align-items: baseline; justify-content: space-between; gap: 20px; margin-bottom: 22px; }
+.steps .cap b { font-family: var(--disp); font-weight: 900; font-size: clamp(1.25rem, 2vw, 1.6rem); color: #fff; }
+.steps ol { display: grid; grid-template-columns: repeat(5, 1fr); border-top: 1px solid rgba(255,255,255,.22); list-style: none; }
+.steps li { padding: 20px 0 0; padding-inline-end: 14px; }
+.steps li span { display: block; font-size: 13px; color: var(--acc); direction: ltr; text-align: right; }
+.steps li b { display: block; font-weight: 600; font-size: clamp(14.5px, 1.3vw, 17px); line-height: 1.6; color: #fff; margin-top: 6px; }
+
+/* لماذا نحن */
+.cells { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); }
+.cell { background: #fff; padding: 32px; display: flex; flex-direction: column; gap: 14px; min-height: 216px; transition: background-color .3s; }
+.cell:hover { background: #FAFAF9; }
+.cell .tp { display: flex; align-items: center; justify-content: space-between; }
+.cell .tp span { font-size: 12px; color: rgba(10,10,10,.28); direction: ltr; }
+.cell .tp svg { width: 26px; height: 26px; fill: none; stroke: var(--acc-d); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.cell h3 { font-size: 20px; line-height: 1.45; color: var(--ink); margin-top: 6px; }
+.cell p { font-size: 14.5px; line-height: 1.75; color: rgba(10,10,10,.5); }
+
+/* الأعمال */
+.work { padding-top: 0; }
+.bento { display: grid; grid-template-columns: repeat(12, 1fr); grid-auto-rows: auto; gap: 16px; }
+.card { position: relative; display: block; width: 100%; overflow: hidden; border-radius: 16px; background: #111; color: #fff; text-align: start; isolation: isolate; }
+.card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s var(--ease); z-index: -2; }
+.card::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(10,10,10,.9) 0%, rgba(10,10,10,.25) 46%, rgba(10,10,10,.05) 100%); z-index: -1; transition: opacity .4s; }
+.card:hover img { transform: scale(1.05); }
+.card .br { position: absolute; top: 16px; inset-inline-start: 16px; width: 18px; height: 18px; border-top: 1.5px solid var(--acc); border-inline-start: 1.5px solid var(--acc); opacity: .9; }
+.card .pl { position: absolute; top: 18px; inset-inline-end: 18px; width: 44px; height: 44px; border-radius: 50%; background: rgba(10,10,10,.4); border: 1px solid rgba(255,255,255,.35); display: grid; place-items: center; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); transition: background-color .3s, border-color .3s, transform .4s var(--ease); }
+.card .pl svg { width: 13px; height: 13px; fill: #fff; margin-inline-end: -2px; transition: fill .3s; }
+.card:hover .pl { background: var(--acc); border-color: var(--acc); transform: scale(1.1); }
+.card:hover .pl svg { fill: var(--ink); }
+.card .tx { position: absolute; inset-inline: 24px; bottom: 22px; }
+.card .c { display: block; font-size: 12px; line-height: 1.5; color: rgba(255,255,255,.6); }
+.card h3 { display: block; font-size: 20px; line-height: 1.5; color: #fff; margin-top: 2px; }
+.card .m { display: block; font-size: 12.5px; line-height: 1.5; color: rgba(255,255,255,.5); margin-top: 2px; }
+.card .m b { font-weight: 600; color: var(--acc); }
+.c-a { grid-column: span 7; grid-row: span 2; min-height: 536px; }
+.c-a h3 { font-size: clamp(22px, 2.2vw, 28px); }
+.c-b { grid-column: span 5; height: 300px; }
+.c-c { grid-column: span 5; height: 220px; }
+.c-d, .c-e { grid-column: span 6; height: 290px; }
+
+/* الشركاء */
+.partners { padding-top: 0; }
+.logos { display: grid; grid-template-columns: repeat(6, 1fr); border-top: 1px solid var(--line); border-inline-start: 1px solid var(--line); }
+.logos li { height: 118px; border-bottom: 1px solid var(--line); border-inline-end: 1px solid var(--line); display: flex; align-items: center; justify-content: center; padding: 22px 26px; }
+.logos img { max-width: 100%; max-height: 100%; object-fit: contain; filter: grayscale(1); opacity: .5; transition: filter .45s, opacity .45s, transform .45s var(--ease); }
+.logos li:hover img { filter: none; opacity: 1; transform: scale(1.06); }
+
+/* الهوية */
+.ident { padding-top: 0; }
+.trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(20px, 3vw, 40px); }
+.trio > div { border-top: 1px solid rgba(10,10,10,.85); padding-top: 22px; }
+.trio h3 { font-size: 22px; line-height: 1.4; color: var(--ink); }
+.trio p { font-size: 15.5px; line-height: 1.95; color: rgba(10,10,10,.62); margin-top: 12px; }
+.trio dl { margin-top: 12px; }
+.trio dt { font-weight: 600; font-size: 15.5px; color: var(--ink); margin-top: 10px; }
+.trio dd { font-size: 14.5px; line-height: 1.75; color: rgba(10,10,10,.55); }
+
+/* الختام */
+.cta { padding-block: clamp(110px, 14vw, 208px); }
+.cta .glow { position: absolute; width: 46vw; height: 46vw; min-width: 420px; min-height: 420px; border-radius: 50%; background: radial-gradient(circle, rgba(244,134,26,.15) 0%, transparent 70%); top: 50%; left: 50%; transform: translate(-50%, -50%); pointer-events: none; }
+.cta h2 { font-size: clamp(2.1rem, 5.6vw, 5.4rem); line-height: 1.22; margin-top: 30px; color: #fff; }
+.cta h2 .o { color: var(--acc); }
+.cta p { max-width: 560px; font-size: 17px; line-height: 1.95; color: rgba(255,255,255,.5); margin-top: 30px; }
+.cta .act { display: flex; align-items: center; flex-wrap: wrap; gap: 26px; margin-top: 44px; }
+.cta .mail { font-size: 14.5px; color: rgba(255,255,255,.5); transition: color .3s; }
+.cta .mail:hover { color: #fff; }
+
+/* التذييل */
+.foot { background: var(--ink); color: #fff; border-top: 1px solid var(--dline); }
+.foot .cols { max-width: 1400px; margin-inline: auto; padding: 64px clamp(20px, 3vw, 40px) 56px; display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 40px; }
+.foot .logo { height: 62px; width: auto; }
+.foot .about { font-size: 14px; line-height: 1.75; color: rgba(255,255,255,.5); max-width: 320px; margin-top: 22px; }
+.foot .soc { display: flex; gap: 18px; margin-top: 24px; }
+.foot .soc a { color: rgba(255,255,255,.4); transition: color .3s; }
+.foot .soc a:hover { color: var(--acc); }
+.foot .soc svg { width: 19px; height: 19px; fill: currentColor; display: block; }
+.foot h4 { font-family: var(--body); font-size: 12px; font-weight: 600; color: var(--acc); margin-bottom: 18px; }
+.foot .col a, .foot .col p { display: block; font-size: 14px; line-height: 1.6; color: rgba(255,255,255,.6); margin-bottom: 12px; transition: color .3s; }
+.foot .col a:hover { color: #fff; }
+.foot .col p.s { color: rgba(255,255,255,.4); }
+.foot .bar { border-top: 1px solid var(--dline); }
+.foot .bar > div { max-width: 1400px; margin-inline: auto; padding: 20px clamp(20px, 3vw, 40px); display: flex; align-items: center; justify-content: space-between; gap: 16px; font-size: 12px; color: rgba(255,255,255,.32); }
+.foot .bar img { height: 20px; width: auto; opacity: .7; }
+
+/* مشغّل الفيديو */
+.lbx { position: fixed; inset: 0; z-index: 90; background: rgba(5,5,5,.94); display: grid; place-items: center; padding: clamp(16px, 4vw, 56px); opacity: 0; visibility: hidden; transition: opacity .4s, visibility .4s; }
+.lbx.open { opacity: 1; visibility: visible; }
+.lbx .box { width: min(1120px, 100%); transform: scale(.96); transition: transform .5s var(--ease); }
+.lbx.open .box { transform: none; }
+.lbx video { width: 100%; max-height: 78vh; border-radius: 14px; background: #000; }
+.lbx .ttl { display: flex; align-items: center; justify-content: space-between; gap: 16px; color: #fff; margin-bottom: 14px; }
+.lbx .ttl b { font-family: var(--disp); font-weight: 900; font-size: clamp(17px, 2vw, 22px); line-height: 1.5; }
+.lbx .x { width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255,255,255,.3); display: grid; place-items: center; color: #fff; flex: none; transition: background-color .3s, color .3s, border-color .3s; }
+.lbx .x:hover { background: var(--acc); border-color: var(--acc); color: var(--ink); }
+.lbx .x svg { width: 16px; height: 16px; stroke: currentColor; stroke-width: 2; fill: none; stroke-linecap: round; }
+
+/* الشاشات الأصغر */
+@media (max-width: 1023px) {
+  .nav { display: none; }
+  .burger { display: block; }
+  .logos { grid-template-columns: repeat(4, 1fr); }
+  .panel .inner { grid-template-columns: 1fr; padding-inline-start: 8px; }
+  .c-a { grid-column: span 12; grid-row: auto; min-height: 420px; }
+  .c-b, .c-c, .c-d, .c-e { grid-column: span 6; height: 260px; }
+  .steps ol { grid-template-columns: repeat(3, 1fr); row-gap: 8px; }
+  .steps li { border-top: 1px solid rgba(255,255,255,.22); margin-top: -1px; padding-bottom: 14px; }
+  .foot .cols { grid-template-columns: 1fr 1fr; }
+  .foot .cols > div:first-child { grid-column: 1 / -1; }
+}
+@media (max-width: 760px) {
+  .head { flex-direction: column; align-items: flex-start; gap: 18px; }
+  .cells { grid-template-columns: 1fr 1fr; }
+  .cell { padding: 24px 20px; min-height: 0; }
+  .trio { grid-template-columns: 1fr; gap: 34px; }
+  .logos { grid-template-columns: repeat(3, 1fr); }
+  .logos li { height: 96px; padding: 18px 16px; }
+  .items { grid-template-columns: 1fr; }
+  .top { height: 68px; }
+  .top .pill { height: 36px; padding: 0 15px; font-size: 13px; }
+  .top .pill .arr { display: none; }
+  .brand img { height: 28px; }
+  .hero .wrap { padding-top: min(22vh, 200px); }
+}
+@media (max-width: 560px) {
+  .cells { grid-template-columns: 1fr; }
+  .c-a { min-height: 380px; }
+  .c-b, .c-c, .c-d, .c-e { grid-column: span 12; height: 240px; }
+  .steps ol { grid-template-columns: 1fr 1fr; }
+  .st { min-width: 0; flex: 1 1 28%; padding: 16px 10px 14px; }
+  .foot .cols { grid-template-columns: 1fr; }
+  .foot .bar > div { flex-direction: row; }
+  .cta .act { gap: 18px; }
+}
+@media (hover: none) {
+  .logos img { filter: none; opacity: .92; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .js .rv, .js .mask > span { opacity: 1; transform: none; transition: none; }
+  .scroll::after { animation: none; }
+  .card img, .pill, .panel { transition: none; }
+}
+</style>
+</head>
+<body>
+
+<div class="prog" id="prog"></div>
+
+<header class="top" id="top">
+  <div class="in">
+    <button class="burger" id="burger" aria-label="القائمة" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <nav class="nav" aria-label="أقسام الموقع">
+      <a href="#services">خدماتنا</a>
+      <a href="#why">لماذا نحن</a>
+      <a href="#work">أعمالنا</a>
+      <a href="#about">قصتنا</a>
+      <a href="#partners">شركاؤنا</a>
+    </nav>
+    <a class="brand" href="#home" aria-label="وجهة الرفادة — الرئيسية"><img src="assets/logo/mark-white.svg" alt="وجهة الرفادة" width="61" height="34"></a>
+    <a class="pill" href="https://wa.me/966555674090" target="_blank" rel="noopener">تواصل معنا<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 17 7 7M7 16V7h9"/></svg></a>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <a class="m" href="#services" style="--d:.05s">خدماتنا</a>
+  <a class="m" href="#why" style="--d:.1s">لماذا نحن</a>
+  <a class="m" href="#work" style="--d:.15s">أعمالنا</a>
+  <a class="m" href="#about" style="--d:.2s">قصتنا</a>
+  <a class="m" href="#partners" style="--d:.25s">شركاؤنا</a>
+  <a class="pill" href="https://wa.me/966555674090" target="_blank" rel="noopener">تواصل عبر واتساب<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 17 7 7M7 16V7h9"/></svg></a>
+</div>
+
+<main>
+
+<!-- الواجهة -->
+<section class="hero" id="home">
+  <video id="heroVideo" autoplay muted loop playsinline preload="metadata" poster="assets/img/hero-poster.jpg" aria-hidden="true">
+    <source src="assets/video/hero.mp4" type="video/mp4">
+  </video>
+  <div class="shade"></div>
+  <div class="wrap rv in" id="heroText">
+    <p class="kick">شركة وجهة الرفادة للتجارة · مكة المكرمة</p>
+    <h1><span class="mask"><span>شريك التنفيذ</span></span> <span class="mask"><span style="--d:.12s">والتوريد.</span></span></h1>
+    <p class="sb">حلول متكاملة في الإعاشة والسقيا والتوريد والتوزيع، من التجهيز إلى الوصول</p>
+    <button class="play" type="button" data-video="assets/video/wojha-report.mp4" data-title="تقرير وجهة الرفادة" data-poster="assets/work/wojha-report.jpg"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.500z"/></svg></i>شاهد التقرير المصوّر</button>
+  </div>
+  <span class="scroll" aria-hidden="true"></span>
+</section>
+
+<!-- من نحن -->
+<section class="sec story" id="about">
+  <div class="dots"></div>
+  <div class="glow"></div>
+  <div class="wrap">
+    <p class="lb rv">قصتنا</p>
+    <h2 class="t1 rv" style="--d:.08s">خبرة ميدانية</h2>
+    <p class="t2 rv" style="--d:.16s">تصنع الفرق.</p>
+    <p class="d rv" style="--d:.24s">وجهة الرفادة شركة تنفيذية متخصصة في خدمات الإعاشة والسقيا والتوريد والتوزيع، انطلقت من مكة المكرمة، مستندةً إلى خبرة ميدانية راسخة في تنفيذ المشاريع الموسمية والمستمرة.</p>
+    <div class="stats">
+      <div class="st rv" style="--d:.3s"><b><i>+</i>37</b><span>مليون عبوة ماء</span></div>
+      <div class="st rv" style="--d:.38s"><b><i>+</i>3</b><span>ملايين وجبة</span></div>
+      <div class="st rv" style="--d:.46s"><b><i>+</i>5</b><span>سنوات من الخبرة</span></div>
+    </div>
+    <a class="pill rv" style="--d:.54s" href="assets/wojha-profile.pdf" download="بروفايل شركة وجهة الرفادة.pdf">تحميل الملف التعريفي<svg class="arr" viewBox="0 0 24 24" aria-hidden="true" style="transform:none"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+  </div>
+  <div class="fade"></div>
+</section>
+
+<!-- الخدمات -->
+<section class="sec dark svc" id="services">
+  <div class="gridbg"></div>
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="lb rv">خدماتنا</p>
+        <h2 class="h2 rv" style="--d:.08s">ماذا نقدم</h2>
+      </div>
+    </div>
+
+    <div class="rows">
+      <div class="row rv open">
+        <button type="button" aria-expanded="true" aria-controls="p1"><span class="no">01</span><h3>تنفيذ مشاريع الجمعيات الخيرية</h3><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 17 7 7M7 16V7h9"/></svg></span></button>
+        <div class="panel" id="p1"><div><div class="inner">
+          <div>
+            <p class="d">شريك تنفيذي يدير المشروع من التوريد والتجهيز إلى التوزيع والتوثيق. نخفف العبء التشغيلي على الجمعية عبر نقطة اتصال واحدة تدير التوريد والتجهيز والنقل والتوزيع والتوثيق، مع مرونة في الكميات والمواقع والمواسم.</p>
+          </div>
+          <div class="items">
+            <div><h4>الإفطار والإطعام</h4><p>تجهيز وجبات إفطار الصائمين وتنفيذ مشاريع الإطعام.</p></div>
+            <div><h4>السقيا والمياه</h4><p>توريد وتوزيع عبوات المياه وتنفيذ مشاريع السقيا.</p></div>
+            <div><h4>السلال والمواد الغذائية</h4><p>تجهيز السلال الغذائية وتوزيع المواد حسب احتياج المشروع.</p></div>
+            <div><h4>المواسم والمبادرات</h4><p>تنفيذ مشاريع رمضان والحج والمواسم والمبادرات الطارئة.</p></div>
+            <div><h4>هوية المشروع والتوثيق</h4><p>ملصقات، تصوير صور وفيديو، وتوثيق بأسماء المتبرعين.</p></div>
+            <div><h4>التقارير والإشراف</h4><p>إشراف ميداني، متابعة الكميات، وإعداد تقرير ختامي.</p></div>
+          </div>
+        </div></div></div>
+      </div>
+
+      <div class="row rv" style="--d:.08s">
+        <button type="button" aria-expanded="false" aria-controls="p2"><span class="no">02</span><h3>تجارة وتوزيع المياه والعصائر والآيس كريم</h3><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 17 7 7M7 16V7h9"/></svg></span></button>
+        <div class="panel" id="p2"><div><div class="inner">
+          <div>
+            <p class="d">حلول توريد بالجملة ونصف الجملة للشركات والفنادق ونقاط البيع والفعاليات، مع مرونة في الكميات وجدولة التسليم. نوفر المنتجات من خلال موردين ومصانع، وندير التخزين والنقل ومسارات التوزيع وفق طبيعة كل عميل.</p>
+            <p class="sub">المنتجات</p>
+            <div class="chips"><span class="chip">المياه بمختلف الأحجام</span><span class="chip">العصائر والمشروبات</span><span class="chip">الآيس كريم والمنتجات المبردة</span><span class="chip">منتجات الضيافة</span><span class="chip">توريد الفعاليات</span></div>
+            <p class="sub">الجهات التي نخدمها</p>
+            <p class="d" style="font-size:14.5px">الفنادق، الشركات، المطاعم والكافيهات، البقالات والسوبرماركت، قاعات المناسبات، الجهات الطبية، مواقع العمل، ونقاط البيع.</p>
+          </div>
+          <div class="items">
+            <div><h4>العقود الشهرية</h4><p>توريد أسبوعي أو شهري بكميات وأسعار تعاقدية.</p></div>
+            <div><h4>البيع المباشر</h4><p>توفير المنتجات وتسليمها للعميل حسب الكمية المطلوبة.</p></div>
+            <div><h4>الفعاليات والمناسبات</h4><p>توفير المياه والعصائر والمنتجات المبردة في الموقع.</p></div>
+            <div><h4>مسارات نقاط البيع</h4><p>تنظيم زيارات توزيع يومية أو أسبوعية للبقالات والمتاجر.</p></div>
+            <div><h4>التسليم المبرد</h4><p>حلول تخزين ونقل مبردة عند الحاجة للمحافظة على الجودة.</p></div>
+            <div><h4>الجملة ونصف الجملة</h4><p>أسعار مناسبة للفنادق والشركات والمطاعم والموزعين.</p></div>
+          </div>
+        </div></div></div>
+      </div>
+
+      <div class="row rv" style="--d:.16s">
+        <button type="button" aria-expanded="false" aria-controls="p3"><span class="no">03</span><h3>عقود الإعاشة للشركات والفنادق</h3><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 17 7 7M7 16V7h9"/></svg></span></button>
+        <div class="panel" id="p3"><div><div class="inner">
+          <div>
+            <p class="d">خدمات إعاشة دورية أو موسمية تشمل الوجبات والضيافة والتشغيل، مع متابعة الجودة والكميات ومواعيد التسليم.</p>
+            <p class="sub">القطاعات المستهدفة</p>
+            <div class="chips"><span class="chip">الفنادق</span><span class="chip">الشركات</span><span class="chip">المصانع</span><span class="chip">سكن العمال</span><span class="chip">المشاريع الإنشائية</span><span class="chip">المدارس</span><span class="chip">المراكز الطبية</span><span class="chip">شركات الحج والعمرة</span><span class="chip">الفعاليات</span></div>
+          </div>
+          <div class="items">
+            <div><h4>الوجبات اليومية</h4><p>الإفطار والغداء والعشاء، ووجبات العمال والوجبات الفردية والجماعية.</p></div>
+            <div><h4>الضيافة</h4><p>المياه والعصائر والقهوة والشاي والتمور والحلويات والبوفيهات.</p></div>
+            <div><h4>الإعاشة الموسمية</h4><p>رمضان والحج والعمرة والمعارض والمؤتمرات والفعاليات والمناسبات.</p></div>
+            <div><h4>التشغيل الكامل</h4><p>إدارة الموقع وتوفير الوجبات والعمالة والإشراف على التوزيع.</p></div>
+          </div>
+        </div></div></div>
+      </div>
+    </div>
+
+    <div class="steps">
+      <div class="cap rv"><b>منظومة تشغيلية متكاملة</b><span class="lb">من التوريد إلى التنفيذ</span></div>
+      <ol>
+        <li class="rv" style="--d:.05s"><span>01</span><b>دراسة الاحتياج</b></li>
+        <li class="rv" style="--d:.12s"><span>02</span><b>التوريد والتجهيز</b></li>
+        <li class="rv" style="--d:.19s"><span>03</span><b>النقل والتوزيع</b></li>
+        <li class="rv" style="--d:.26s"><span>04</span><b>الإشراف الميداني</b></li>
+        <li class="rv" style="--d:.33s"><span>05</span><b>التوثيق وتقارير التنفيذ</b></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- لماذا نحن -->
+<section class="sec light" id="why">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="lb rv">لماذا نحن</p>
+        <h2 class="h2 rv" style="--d:.08s">لماذا وجهة الرفادة؟</h2>
+      </div>
+      <div class="side rv" style="--d:.16s">
+        <p>نحوّل تفاصيل المشروع إلى تنفيذ منظم، بجودة موثوقة ومتابعة ميدانية حتى التسليم.</p>
+        <a class="more" href="https://wa.me/966555674090" target="_blank" rel="noopener" style="margin-top:14px">تحدّث معنا<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 17 7 7M7 16V7h9"/></svg></a>
+      </div>
+    </div>
+    <div class="cells rv">
+      <div class="cell"><div class="tp"><span>01</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg></div><h3>خبرة تشغيلية</h3><p>معرفة بطبيعة المشاريع الموسمية والميدانية.</p></div>
+      <div class="cell"><div class="tp"><span>02</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="6" r="2.2"/><circle cx="19" cy="6" r="2.2"/><circle cx="12" cy="18" r="2.2"/><path d="M7.2 6h9.6M6.2 7.9l4.6 8.2M17.8 7.9l-4.6 8.2"/></svg></div><h3>شبكة توريد</h3><p>مرونة في توفير المنتجات والكميات المطلوبة.</p></div>
+      <div class="cell"><div class="tp"><span>03</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></svg></div><h3>توثيق وتقارير</h3><p>تصوير وفيديو وتقارير تعكس مراحل التنفيذ.</p></div>
+      <div class="cell"><div class="tp"><span>04</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3 5 13.5h6L10 21l8-10.5h-6z"/></svg></div><h3>سرعة استجابة</h3><p>تعامل منظم مع الطلبات العاجلة والمتغيرة.</p></div>
+      <div class="cell"><div class="tp"><span>05</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="12" r="6"/><circle cx="15" cy="12" r="6"/></svg></div><h3>شراكات طويلة</h3><p>علاقات قائمة على الأمانة والوضوح والالتزام.</p></div>
+      <div class="cell"><div class="tp"><span>06</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></svg></div><h3>إشراف مباشر</h3><p>متابعة ميدانية من التجهيز حتى التسليم.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- الأعمال -->
+<section class="sec light work" id="work">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="lb rv">أعمالنا</p>
+        <h2 class="h2 rv" style="--d:.08s">من الميدان</h2>
+      </div>
+      <button class="more rv" style="--d:.16s" type="button" data-video="assets/video/wojha-report.mp4" data-title="تقرير وجهة الرفادة" data-poster="assets/work/wojha-report.jpg">شاهد تقرير وجهة الرفادة<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 17 7 7M7 16V7h9"/></svg></button>
+    </div>
+    <div class="bento">
+      <button class="card c-a rv" type="button" data-video="assets/video/aoun.mp4" data-title="جمعية العون الخيرية — إفطار صائم بالحرم المكي 1447هـ" data-poster="assets/work/aoun.jpg">
+        <img src="assets/work/aoun.jpg" alt="" loading="lazy"><i class="br"></i><i class="pl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></i>
+        <span class="tx"><span class="c">إفطار صائم بالحرم المكي · رمضان 1447هـ</span><h3>جمعية العون الخيرية</h3><span class="m"><b>88,237</b> وجبة</span></span>
+      </button>
+      <button class="card c-b rv" style="--d:.1s" type="button" data-video="assets/video/abu-rakah.mp4" data-title="جمعية البر بأبو راكة — إفطار صائم بالحرم المكي 1447هـ" data-poster="assets/work/abu-rakah.jpg">
+        <img src="assets/work/abu-rakah.jpg" alt="" loading="lazy"><i class="br"></i><i class="pl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></i>
+        <span class="tx"><span class="c">إفطار صائم بالحرم المكي · رمضان 1447هـ</span><h3>جمعية البر بأبو راكة</h3><span class="m"><b>51,030</b> وجبة</span></span>
+      </button>
+      <button class="card c-c rv" style="--d:.18s" type="button" data-video="assets/video/khurmah.mp4" data-title="جمعية البر بالخرمة — إفطار صائم بالحرم المكي 1447هـ" data-poster="assets/work/khurmah.jpg">
+        <img src="assets/work/khurmah.jpg" alt="" loading="lazy"><i class="br"></i><i class="pl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></i>
+        <span class="tx"><span class="c">إفطار صائم بالحرم المكي · رمضان 1447هـ</span><h3>جمعية البر بالخرمة</h3><span class="m"><b>44,000</b> وجبة</span></span>
+      </button>
+      <button class="card c-d rv" type="button" data-video="assets/video/karamah.mp4" data-title="جمعية كرامة — إفطار صائم بالحرم المكي 1447هـ" data-poster="assets/work/karamah.jpg">
+        <img src="assets/work/karamah.jpg" alt="" loading="lazy"><i class="br"></i><i class="pl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></i>
+        <span class="tx"><span class="c">إفطار صائم بالحرم المكي · رمضان 1447هـ</span><h3>جمعية كرامة للعناية بكبار السن</h3><span class="m"><b>17,960</b> وجبة</span></span>
+      </button>
+      <button class="card c-e rv" style="--d:.1s" type="button" data-video="assets/video/nabe.mp4" data-title="جمعية نبع الخير — إفطار صائم بالحرم المكي 1447هـ" data-poster="assets/work/nabe.jpg">
+        <img src="assets/work/nabe.jpg" alt="" loading="lazy"><i class="br"></i><i class="pl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></i>
+        <span class="tx"><span class="c">إفطار صائم بالحرم المكي · رمضان 1447هـ</span><h3>جمعية نبع الخير</h3><span class="m"><b>14,624</b> وجبة</span></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- الشركاء -->
+<section class="sec light partners" id="partners">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="lb rv">شركاء النجاح</p>
+        <h2 class="h2 rv" style="--d:.08s">ثقة نفخر بها</h2>
+      </div>
+      <div class="side rv" style="--d:.16s"><p>نفخر بخدمة الجمعيات والمؤسسات الخيرية والمتاجر في تنفيذ مشاريع ذات أثر.</p></div>
+    </div>
+    <!-- لتغيير شعار: استبدل ملف الصورة داخل assets/partners أو عدّل الاسم والمسار هنا -->
+    <ul class="logos rv">
+      <li title="مؤسسة إبراهيم الإبراهيم الخيرية"><img src="assets/partners/ibrahim.png" alt="مؤسسة إبراهيم الإبراهيم الخيرية" loading="lazy"></li>
+      <li title="جمعية البر بالطائف"><img src="assets/partners/taif.png" alt="جمعية البر بالطائف" loading="lazy"></li>
+      <li title="جمعية البر بمركز شعر"><img src="assets/partners/shaar.png" alt="جمعية البر بمركز شعر" loading="lazy"></li>
+      <li title="جمعية البر بأبو راكة"><img src="assets/partners/abu-rakah.png" alt="جمعية البر بأبو راكة" loading="lazy"></li>
+      <li title="جمعية البر بالخرمة"><img src="assets/partners/khurmah.png" alt="جمعية البر بالخرمة" loading="lazy"></li>
+      <li title="جمعية البر الخيرية بالعويلة"><img src="assets/partners/uwaylah.png" alt="جمعية البر الخيرية بالعويلة" loading="lazy"></li>
+      <li title="جمعية البر الخيرية بأملج"><img src="assets/partners/umluj.png" alt="جمعية البر الخيرية بأملج" loading="lazy"></li>
+      <li title="جمعية نبع الخير"><img src="assets/partners/nabe.png" alt="جمعية نبع الخير" loading="lazy"></li>
+      <li title="جمعية كرامة للعناية بكبار السن"><img src="assets/partners/karamah.png" alt="جمعية كرامة للعناية بكبار السن" loading="lazy"></li>
+      <li title="جمعية العون الخيرية"><img src="assets/partners/aoun.png" alt="جمعية العون الخيرية" loading="lazy"></li>
+      <li title="جمعية رضوان الخيرية"><img src="assets/partners/ridwan.png" alt="جمعية رضوان الخيرية" loading="lazy"></li>
+      <li title="جمعية تحفيظ القرآن الكريم بالمحاني"><img src="assets/partners/mahani.png" alt="جمعية تحفيظ القرآن الكريم بالمحاني" loading="lazy"></li>
+      <li title="مدن"><img src="assets/partners/modon.png" alt="مدن" loading="lazy"></li>
+      <li title="شركة مجرات لخدمات الأعمال"><img src="assets/partners/majarrat.png" alt="شركة مجرات لخدمات الأعمال" loading="lazy"></li>
+      <li title="يسر"><img src="assets/partners/ysr.png" alt="يسر" loading="lazy"></li>
+      <li title="وصال"><img src="assets/partners/wsal.png" alt="وصال" loading="lazy"></li>
+      <li title="متجر مقام"><img src="assets/partners/maqam.png" alt="متجر مقام" loading="lazy"></li>
+      <li title="متجر معين"><img src="assets/partners/mueen.png" alt="متجر معين" loading="lazy"></li>
+    </ul>
+  </div>
+</section>
+
+<!-- الهوية -->
+<section class="sec light ident" id="identity">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="lb rv">هويتنا المؤسسية</p>
+        <h2 class="h2 rv" style="--d:.08s">رؤية واضحة… ورسالة تُنفَّذ</h2>
+      </div>
+    </div>
+    <div class="trio">
+      <div class="rv"><h3>رسالتنا</h3><p>تقديم حلول متكاملة في الإعاشة والتوريد والتوزيع، تساعد الجمعيات والشركات والفنادق على تنفيذ احتياجاتها بكفاءة، بدءًا من توفير المنتجات وتجهيزها، وحتى النقل والتوزيع والإشراف والتوثيق.</p></div>
+      <div class="rv" style="--d:.1s"><h3>رؤيتنا</h3><p>أن تكون وجهة الرفادة من الشركات الرائدة في تنفيذ مشاريع الإعاشة والسقيا للقطاع الخيري، وتقديم حلول التوريد والتوزيع والإعاشة للقطاعين الحكومي والخاص بجودة وموثوقية عالية.</p></div>
+      <div class="rv" style="--d:.2s"><h3>قيمنا الأساسية</h3>
+        <dl>
+          <dt>الأمانة</dt><dd>الدقة في التنفيذ والكميات، والمحافظة على ثقة العميل وهويته.</dd>
+          <dt>الالتزام</dt><dd>احترام المواعيد والمواصفات المتفق عليها في جميع مراحل المشروع.</dd>
+          <dt>الجودة</dt><dd>الاهتمام بسلامة المنتجات وجودة التجهيز والنقل والتسليم.</dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- الختام -->
+<section class="sec dark cta" id="contact">
+  <div class="glow"></div>
+  <div class="wrap rv">
+    <p class="lb">لنبدأ</p>
+    <h2><span class="mask"><span>عندما يكون التنفيذ مسؤولية…</span></span> <span class="mask"><span class="o" style="--d:.12s">تكون وجهة الرفادة خياركم</span></span></h2>
+    <p>في وجهة الرفادة نؤمن أن نجاح المشروع يبدأ بشريك يعتمد عليه؛ لذلك نقدم حلولًا متكاملة في الإعاشة والتوريد والتوزيع، نديرها باحترافية من دراسة الاحتياج والتخطيط، إلى التنفيذ والإشراف والتوثيق، حتى التسليم بجودة وثقة تليق بتطلعات عملائنا.</p>
+    <div class="act">
+      <a class="pill" href="https://wa.me/966555674090" target="_blank" rel="noopener">تواصل معنا<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 17 7 7M7 16V7h9"/></svg></a>
+      <a class="mail" href="mailto:Wojhaa.sa@gmail.com"><span class="ltr">Wojhaa.sa@gmail.com</span></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="cols">
+    <div>
+      <img class="logo" src="assets/logo/logo-white.svg" alt="شركة وجهة الرفادة للتجارة" width="126" height="62" loading="lazy">
+      <p class="about">حلول متكاملة في الإعاشة والسقيا والتوريد والتوزيع، من التجهيز إلى الوصول.</p>
+      <div class="soc">
+        <a href="https://x.com/wojhaa1" target="_blank" rel="noopener" aria-label="إكس"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.240 2.250h3.310l-7.230 8.260 8.500 11.240h-6.660l-5.210-6.820-5.970 6.820H1.680l7.730-8.840L1.250 2.250h6.830l4.710 6.230zm-1.160 17.520h1.830L7.080 4.130H5.120z"/></svg></a>
+        <a href="https://www.instagram.com/wojhaa.sa" target="_blank" rel="noopener" aria-label="إنستغرام"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.200c3.200 0 3.600 0 4.800.100 3.300.100 4.800 1.700 4.900 4.900.100 1.300.100 1.600.100 4.800s0 3.600-.100 4.800c-.100 3.200-1.700 4.800-4.900 4.900-1.300.100-1.600.100-4.800.100s-3.600 0-4.800-.100c-3.300-.100-4.800-1.700-4.900-4.900C2.200 15.600 2.200 15.200 2.200 12s0-3.600.100-4.800C2.400 3.900 4 2.400 7.200 2.300 8.400 2.200 8.800 2.200 12 2.200zm0 4.600a5.200 5.200 0 1 0 0 10.400 5.200 5.200 0 0 0 0-10.400zm0 8.500a3.300 3.300 0 1 1 0-6.600 3.300 3.300 0 0 1 0 6.600zm5.400-9.900a1.200 1.200 0 1 0 0 2.400 1.200 1.200 0 0 0 0-2.400z"/></svg></a>
+        <a href="https://www.tiktok.com/@wejhat_refada" target="_blank" rel="noopener" aria-label="تيك توك"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.600 2h-3.200v13.400a2.700 2.700 0 1 1-2.700-2.700c.300 0 .500 0 .800.100V9.500a6 6 0 1 0 5.100 5.900V8.700a7.700 7.700 0 0 0 4.400 1.400V6.900a4.500 4.500 0 0 1-4.400-4.900z"/></svg></a>
+        <a href="https://www.snapchat.com/add/wojhaa.sa" target="_blank" rel="noopener" aria-label="سناب شات"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.300c2.900 0 5.100 2.200 5.100 5.200v2.100c.5.200 1.200-.3 1.700 0 .6.300.5 1-.1 1.400-.5.300-1.300.5-1.500.9-.2.500.9 2.700 3.300 3.300.5.100.6.700.2 1-.7.500-1.800.6-2.300.8-.3.200-.1.800-.6 1-.6.200-1.500-.2-2.500.1-1 .4-1.700 1.600-3.300 1.600s-2.300-1.200-3.300-1.600c-1-.3-1.900.1-2.500-.1-.5-.2-.3-.8-.6-1-.5-.2-1.600-.3-2.300-.8-.4-.3-.3-.9.2-1 2.400-.6 3.500-2.800 3.300-3.300-.2-.4-1-.6-1.500-.9-.6-.4-.7-1.100-.1-1.400.5-.3 1.200.2 1.700 0V7.500c0-3 2.200-5.200 5.100-5.200z"/></svg></a>
+      </div>
+    </div>
+    <div class="col">
+      <h4>روابط</h4>
+      <a href="#services">خدماتنا</a>
+      <a href="#why">لماذا نحن</a>
+      <a href="#work">أعمالنا</a>
+      <a href="#about">قصتنا</a>
+      <a href="#partners">شركاؤنا</a>
+    </div>
+    <div class="col">
+      <h4>تواصل معنا</h4>
+      <a href="mailto:Wojhaa.sa@gmail.com"><span class="ltr">Wojhaa.sa@gmail.com</span></a>
+      <a href="tel:+966555674090"><span class="ltr">0555674090</span></a>
+      <p style="margin-top:22px;font-weight:500">مكة المكرمة</p>
+      <p class="s">الزايدي</p>
+    </div>
+  </div>
+  <div class="bar"><div>
+    <span>جميع الحقوق محفوظة لشركة وجهة الرفادة للتجارة <span class="ltr">2026</span></span>
+    <img src="assets/logo/mark-white.svg" alt="" width="36" height="20" loading="lazy">
+  </div></div>
+</footer>
+
+<div class="lbx" id="lbx" role="dialog" aria-modal="true" aria-label="مشغّل الفيديو" aria-hidden="true">
+  <div class="box">
+    <div class="ttl"><b id="lbxTitle"></b><button class="x" id="lbxClose" type="button" aria-label="إغلاق"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+    <video id="lbxVideo" controls playsinline preload="none"></video>
+  </div>
+</div>
+
+<script>
+(function () {
+  var doc = document.documentElement;
+  var top = document.getElementById('top');
+  var prog = document.getElementById('prog');
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* شريط التقدّم وخلفية الترويسة */
+  var ticking = false;
+  function onScroll() {
+    var max = doc.scrollHeight - window.innerHeight;
+    prog.style.transform = 'scaleX(' + (max > 0 ? Math.min(1, window.scrollY / max) : 0) + ')';
+    top.classList.toggle('scrolled', window.scrollY > 40);
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
+  onScroll();
+
+  /* ظهور العناصر عند التمرير */
+  var items = document.querySelectorAll('.rv:not(.in)');
+  if ('IntersectionObserver' in window && !reduce) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    items.forEach(function (el) { io.observe(el); });
+  } else {
+    items.forEach(function (el) { el.classList.add('in'); });
+  }
+  /* عنوان الواجهة يبدأ مخفياً ثم ينكشف بعد التحميل */
+  var heroText = document.getElementById('heroText');
+  heroText.classList.remove('in');
+  requestAnimationFrame(function () { setTimeout(function () { heroText.classList.add('in'); }, 120); });
+
+  /* فيديو الواجهة */
+  var hv = document.getElementById('heroVideo');
+  if (reduce) { hv.removeAttribute('autoplay'); hv.pause(); }
+  else { var p = hv.play(); if (p && p.catch) p.catch(function () {}); }
+
+  /* صفوف الخدمات */
+  document.querySelectorAll('.row > button').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var row = btn.parentElement;
+      var open = !row.classList.contains('open');
+      document.querySelectorAll('.row.open').forEach(function (r) {
+        r.classList.remove('open'); r.querySelector('button').setAttribute('aria-expanded', 'false');
+      });
+      if (open) { row.classList.add('open'); btn.setAttribute('aria-expanded', 'true'); }
+    });
+  });
+
+  /* قائمة الجوال */
+  var menu = document.getElementById('menu');
+  var burger = document.getElementById('burger');
+  function setMenu(open) {
+    menu.classList.toggle('open', open);
+    menu.setAttribute('aria-hidden', open ? 'false' : 'true');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    document.body.style.overflow = open ? 'hidden' : '';
+  }
+  burger.addEventListener('click', function () { setMenu(!menu.classList.contains('open')); });
+  menu.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
+
+  /* مشغّل الفيديو */
+  var lbx = document.getElementById('lbx');
+  var lv = document.getElementById('lbxVideo');
+  var lt = document.getElementById('lbxTitle');
+  var lastFocus = null;
+  function openVideo(el) {
+    lastFocus = el;
+    lt.textContent = el.getAttribute('data-title') || '';
+    lv.poster = el.getAttribute('data-poster') || '';
+    lv.src = el.getAttribute('data-video');
+    lbx.classList.add('open'); lbx.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    hv.pause();
+    var p = lv.play(); if (p && p.catch) p.catch(function () {});
+    document.getElementById('lbxClose').focus();
+  }
+  function closeVideo() {
+    if (!lbx.classList.contains('open')) return;
+    lv.pause(); lv.removeAttribute('src'); lv.load();
+    lbx.classList.remove('open'); lbx.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+    if (!reduce) { var p = hv.play(); if (p && p.catch) p.catch(function () {}); }
+    if (lastFocus) lastFocus.focus();
+  }
+  document.querySelectorAll('[data-video]').forEach(function (el) {
+    el.addEventListener('click', function () { openVideo(el); });
+  });
+  document.getElementById('lbxClose').addEventListener('click', closeVideo);
+  lbx.addEventListener('click', function (e) { if (e.target === lbx) closeVideo(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { closeVideo(); setMenu(false); } });
+})();
+</script>
+</body>
+</html>
